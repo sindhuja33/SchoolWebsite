@@ -204,8 +204,8 @@ h2.kicker,
 }
 
 .hero {
-  background: linear-gradient(120deg, rgba(23, 37, 84, 0.88), rgba(45, 53, 166, 0.9)),
-    url('https://picsum.photos/seed/sbms-hero/1600/900') center/cover no-repeat;
+  background: linear-gradient(120deg, rgba(23, 37, 84, 0.72), rgba(45, 53, 166, 0.72)),
+    url('assets/images/campus/aerial-view.jpg') center/cover no-repeat;
   color: var(--surface);
   padding: 120px 0 90px;
 }
@@ -377,8 +377,8 @@ h2.kicker,
 }
 
 .hero-inner {
-  background: linear-gradient(120deg, rgba(23, 37, 84, 0.9), rgba(45, 53, 166, 0.9)),
-    url('https://picsum.photos/seed/sbms-inner/1600/600') center/cover no-repeat;
+  background: linear-gradient(120deg, rgba(23, 37, 84, 0.72), rgba(45, 53, 166, 0.72)),
+    url('assets/images/campus/aerial-view.jpg') center/cover no-repeat;
   color: var(--surface);
   padding: 90px 0 70px;
 }
